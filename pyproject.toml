@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devteam-agents"
+version = "0.3.0"
+description = "A manager, engineers who each own a module, and a reviewer, with memory that outlives sessions"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+devteam = "devteam:main"
+
+[tool.setuptools]
+py-modules = ["devteam"]
+
+[tool.setuptools.data-files]
+"share/devteam/rules/ponytail" = ["rules/ponytail/engineer.md", "rules/ponytail/reviewer.md", "rules/ponytail/LICENSE"]

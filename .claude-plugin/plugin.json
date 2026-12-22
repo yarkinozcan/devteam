@@ -1,0 +1,9 @@
+{
+  "name": "devteam",
+  "displayName": "Dev Team",
+  "version": "0.3.0",
+  "description": "A manager, engineers who each own a module, and a reviewer, with memory kept in your project",
+  "author": {
+    "name": "devteam"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "devteam-local",
+  "owner": {
+    "name": "devteam"
+  },
+  "description": "The devteam plugin, installed from this folder",
+  "plugins": [
+    {
+      "name": "devteam",
+      "source": "./",
+      "description": "A manager, engineers who each own a module, and a reviewer"
+    }
+  ]
+}
